@@ -1,0 +1,320 @@
+{
+  "info": {
+    "_postman_id": "01651052-6118-43e0-bf0b-e31390739722",
+    "name": "API_Becas_Ramos_Alex",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60116064",
+    "_collection_link": "https://go.postman.co/collection/60116064-01651052-6118-43e0-bf0b-e31390739722?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "http://localhost:8080/api/becas/1",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"codigoBeca\": \"BEC-2026-001\",\r\n  \"nombreBeca\": \"Beca Excelencia Académica\",\r\n  \"beneficiario\": \"Camila Paredes\",\r\n  \"montoMensual\": 280.0,\r\n  \"promedioMinimo\": 9.3,\r\n  \"duracionMeses\": 12,\r\n  \"fechaInicio\": \"2026-01-15\",\r\n  \"estado\": \"ACTIVA\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/becas/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "becas",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/becas",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"codigoBeca\": \"BEC-2026-011\",\r\n  \"nombreBeca\": \"Beca Excelencia Técnica\",\r\n  \"beneficiario\": \"Alex Ramos\",\r\n  \"montoMensual\": 300.0,\r\n  \"promedioMinimo\": 9.0,\r\n  \"duracionMeses\": 12,\r\n  \"fechaInicio\": \"2026-04-01\",\r\n  \"estado\": \"ACTIVA\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/becas",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "becas"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/becas/1",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"estado\": \"SUSPENDIDA\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/becas/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "becas",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/becas/11",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/becas/11",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "becas",
+            "11"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/becas/total",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/becas/total",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "becas",
+            "total"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/becas/buscar",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/becas/buscar?beneficiario=Camila",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "becas",
+            "buscar"
+          ],
+          "query": [
+            {
+              "key": "beneficiario",
+              "value": "Camila"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/becas/filtrar",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/becas/filtrar?estado=ACTIVA&montoMinimo=250",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "becas",
+            "filtrar"
+          ],
+          "query": [
+            {
+              "key": "estado",
+              "value": "ACTIVA"
+            },
+            {
+              "key": "montoMinimo",
+              "value": "250"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/becas/999",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/becas/999",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "becas",
+            "999"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/becas",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"codigoBeca\": \"BEC-2026-001\",\r\n  \"nombreBeca\": \"Beca Duplicada Prueba\",\r\n  \"beneficiario\": \"Alex Ramos\",\r\n  \"montoMensual\": 250.0,\r\n  \"promedioMinimo\": 9.0,\r\n  \"duracionMeses\": 12,\r\n  \"fechaInicio\": \"2026-04-01\",\r\n  \"estado\": \"ACTIVA\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/becas",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "becas"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/becas",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"codigoBeca\": \"\",\r\n  \"nombreBeca\": \"Beca Prueba\",\r\n  \"beneficiario\": \"\",\r\n  \"montoMensual\": -50.0,\r\n  \"promedioMinimo\": 12.0,\r\n  \"duracionMeses\": 0,\r\n  \"fechaInicio\": \"2026-04-01\",\r\n  \"estado\": \"ACTIVA\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/becas",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "becas"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/becas/activos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/becas/activos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "becas",
+            "activos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/becas",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/becas",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "becas"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
